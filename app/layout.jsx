@@ -1,6 +1,7 @@
 import "./globals.css";
 import { Inter } from "next/font/google";
-import Snow from "../components/Snow"; // NEW line 1
+import Snow from "../components/Snow";
+import Snowball from "../components/Snowball";
 
 const inter = Inter({ subsets: ["latin"], display: "swap" });
 
@@ -47,7 +48,8 @@ export default function RootLayout({ children }) {
             Styled in app/globals.css under "NEW: skip-to-content link". */}
         <a href="#main" className="skip-link">Skip to content</a>
         {children}
-        <Snow /> {/* NEW line 2 */}
+        <Snow />
+        <Snowball />
       </body>
     </html>
   );
